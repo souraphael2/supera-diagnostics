@@ -460,7 +460,7 @@ var intl_tel_input_script = {"url":"/wp-content/plugins/romethemeform/widgets/as
 							<div class="elementor-counter">
 						<div class="elementor-counter-number-wrapper">
 				<span class="elementor-counter-number-prefix"></span>
-				<span class="elementor-counter-number" data-duration="2000" data-to-value="10" data-from-value="0" data-delimiter=",">0</span>
+				<span class="elementor-counter-number" data-duration="2000" data-to-value="10" data-from-value="0" data-delimiter=",">10</span>
 				<span class="elementor-counter-number-suffix">+</span>
 			</div>
 		</div>
@@ -698,7 +698,7 @@ var intl_tel_input_script = {"url":"/wp-content/plugins/romethemeform/widgets/as
 							<div class="elementor-counter">
 						<div class="elementor-counter-number-wrapper">
 				<span class="elementor-counter-number-prefix">+</span>
-				<span class="elementor-counter-number" data-duration="2000" data-to-value="6585" data-from-value="0" data-delimiter=",">0</span>
+				<span class="elementor-counter-number" data-duration="2000" data-to-value="6585" data-from-value="0" data-delimiter=",">6585</span>
 				<span class="elementor-counter-number-suffix"></span>
 			</div>
 		</div>
@@ -716,7 +716,7 @@ var intl_tel_input_script = {"url":"/wp-content/plugins/romethemeform/widgets/as
 							<div class="elementor-counter">
 						<div class="elementor-counter-number-wrapper">
 				<span class="elementor-counter-number-prefix">+</span>
-				<span class="elementor-counter-number" data-duration="2000" data-to-value="4460" data-from-value="0" data-delimiter=",">0</span>
+				<span class="elementor-counter-number" data-duration="2000" data-to-value="4460" data-from-value="0" data-delimiter=",">4460</span>
 				<span class="elementor-counter-number-suffix"></span>
 			</div>
 		</div>
@@ -1057,6 +1057,8 @@ const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(
 </script>
 	
 
+
+<script>(function(){function f(){document.querySelectorAll(".elementor-counter-number[data-to-value]").forEach(function(e){var v=parseInt(e.getAttribute("data-to-value"),10);if(!(parseInt(String(e.textContent).replace(/\D/g,""),10)>=v)){e.textContent=v;}});}window.addEventListener("load",function(){setTimeout(f,2500);});})();</script>
 </body></html>
 
 
